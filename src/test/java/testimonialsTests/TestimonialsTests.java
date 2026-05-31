@@ -1,4 +1,4 @@
-package APITests;
+package testimonialsTests;
 
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
