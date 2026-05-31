@@ -1,5 +1,6 @@
 package testimonialsTests;
 
+import commons.Paths;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import org.testng.Assert;
@@ -12,7 +13,7 @@ public class TestimonialsTests {
 
     @BeforeClass
     public void setup() {
-        UserRequestBuilder.loginUser("haybreapril@gmail.com", "@12345678");
+        UserRequestBuilder.loginUser(Paths.EMAIL, Paths.PASSWORD);
     }
 
     @Test(priority = 1)

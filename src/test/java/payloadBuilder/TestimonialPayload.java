@@ -7,31 +7,25 @@ import static io.restassured.RestAssured.given;
 
 public class TestimonialPayload {
 
-    public static RequestSpecification createPayload(String token, String title, String content,
-                                                     int rating, int isPublic) {
+    public static String createPayload(String title, String content,
+                                       int rating, int isPublic) {
 
-        return given()
-                .header("Authorization", "Bearer" + token)
-                .contentType(ContentType.JSON)
-                .body("{ \"Title\": \"" + title + "\", " +
-                            "\"Content\": \"" + content + "\", " +
-                            "\"Rating\": " + rating + ", " +
-                            "\"IsPublic\": " + isPublic + " }");
+        return "{ \"title\": \"" + title + "\", " +
+                "\"content\": \"" + content + "\", " +
+                "\"rating\": " + rating + ", " +
+                "\"isPublic\": " + isPublic + " }";
     }
 
-    public static RequestSpecification updatePayload(String token, String title, String content,
-                                                     int rating) {
+    public static String updatePayload(String title, String content,
+                                       int rating) {
 
-        return given()
-                .header("Authorization", "Bearer" + token)
-                .contentType(ContentType.JSON)
-                .body("{ \"Title\": \"" + title + "\", " +
-                        "\"Content\": \"" + content + "\", " +
-                        "\"Rating\": " + rating + " }");
+        return "{ \"title\": \"" + title + "\", " +
+                "\"content\": \"" + content + "\", " +
+                "\"rating\": " + rating + " }";
     }
 
-    public static RequestSpecification authOnlyPayload(String token) {
-        return given()
-                .header("Authorization", "Bearer" + token);
-    }
+//    public static RequestSpecification authOnlyPayload(String token) {
+//        return given()
+//                .header("Authorization", "Bearer" + token);
+//    }
 }

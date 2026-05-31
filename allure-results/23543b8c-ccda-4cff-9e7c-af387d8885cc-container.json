@@ -1,0 +1,1 @@
+{"uuid":"23543b8c-ccda-4cff-9e7c-af387d8885cc","name":"coursesTests.GetCoursesTest","children":["92a99265-3dd1-4d39-9798-99a09eb8dfc1"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1780254645398,"stop":1780254645630}],"afters":[],"start":1780254638032,"stop":1780254645983}
